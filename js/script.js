@@ -145,7 +145,7 @@ form.addEventListener('submit', e => {
 
 // Contact form: open WhatsApp and submit a copy to Google Sheets via Apps Script.
 // Paste the deployed Apps Script Web App URL (ending in /exec) below.
-const GOOGLE_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz42K6K_km4F3IJZ3y4eR0Qz9b7nD6Be6r_qTMRno29ORx_djfAeCirOtvGrRzJHzaM7A/exec';
+const GOOGLE_APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbwX3-GmqZUgCT6iohGwAFt-984rdzD5_4N9KNMSHpwx8PD1dvYv7bdLsZL93IipCJETSQ/exec';
 
 document.querySelectorAll('.contact form, .newsletter form').forEach(form => {
     form.addEventListener('submit', e => {
